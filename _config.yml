@@ -1,0 +1,39 @@
+title: Parallel Computing
+title_zh: 分布式与并行计算
+title_en: Parallel Computing
+tagline_zh: 从正确并行到可复现加速
+tagline_en: From correct parallelism to reproducible speedup
+description: 中国科学院大学分布式与并行计算双语课程网站
+url: "https://tjluo-ucas.github.io"
+baseurl: "/pc"
+repository: tjluo-ucas/pc
+github_url: https://github.com/tjluo-ucas/pc
+instructor_url: https://github.com/tiejianluo
+author: Tiejian Luo
+instructor_zh: 罗铁坚
+instructor_en: Tiejian Luo
+school_zh: 中国科学院大学
+school_en: University of Chinese Academy of Sciences
+department_zh: 计算机科学与技术学院
+department_en: School of Computer Science and Technology
+email: tjluo@ucas.ac.cn
+default_lang: zh-CN
+timezone: Asia/Shanghai
+markdown: kramdown
+permalink: pretty
+exclude:
+  - README.md
+  - DEPLOYMENT.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - .github
+  - .bundle
+  - _site
+  - vendor
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      lang: zh-CN
