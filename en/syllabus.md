@@ -13,7 +13,21 @@ page_key: syllabus
 
 ## Course purpose
 
+Following the disciplinary framing in the [LLNL parallel-computing tutorial](https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial) and the [ACM Parallel and Distributed Computing knowledge area](https://csed.acm.org/knowledge-areas-parallel-and-distributed-computing-pd-cs2013-version/), parallel computing uses multiple compute resources simultaneously on a decomposable problem and obtains value through control, coordination, and performance analysis. It is not synonymous with concurrency syntax, GPU programming, or “using more threads.”
+
 The course begins with hardware and performance foundations, advances through shared-memory, GPU, and distributed-memory models, and culminates in integrated workloads such as N-body. Students learn to partition work, verify correctness, analyze communication and synchronization, and tune performance.
+
+## Why systematic learning still matters with agents
+
+[Official OpenAI documentation](https://developers.openai.com/) says Codex can understand codebases, build and test features, fix bugs, and review changes. This reduces the cost of API lookup, scaffolding, candidate implementations, and basic tests, but it does not automatically provide:
+
+- a correct dependence graph or serial lower bound for the real problem;
+- complete checks for races, deadlocks, message order, and floating-point nondeterminism;
+- a performance model for caches, NUMA, GPU memory, networks, and imbalance;
+- correctness, profiler, and scaling evidence from actual target hardware;
+- final engineering judgment about cost, maintainability, portability, and risk.
+
+The outcome therefore rises from “write parallel code” to “propose, falsify, revise, and defend a parallel solution.”
 
 ## Learning outcomes
 
@@ -32,6 +46,15 @@ Students completing the course should be able to:
 - **Laboratory path:** eight stages covering environment, OpenMP, CUDA, MPI, and final reporting;
 - **Evidence loop:** predict/design → implement → validate against an oracle → measure → challenge → revise;
 - **Fading scaffold:** D0–D1 concept diagnosis progresses to D5 transfer on an unfamiliar workload.
+
+## Distinctive pedagogy
+
+1. **Problem and prediction before API:** draw dependence/communication and predict bottlenecks before selecting OpenMP, CUDA, or MPI;
+2. **Counterexample-driven understanding:** uneven sizes, schedule perturbation, reordered messages, and extremes attack misconceptions;
+3. **Correctness gate before performance gate:** speedup of a wrong program is never mastery;
+4. **Controlled alternatives:** serial, naive parallel, optimized parallel, and cross-model designs share one evidence protocol;
+5. **Explain-back and transfer:** students explain generated code, failures, and curves, then rebuild the method on unfamiliar work;
+6. **Visible fading scaffolds:** support moves from worked demonstration to goals, resources, and safety boundaries only.
 
 Any compression, overlap, or removal required to fit the 11-week theory and eight-stage lab paths into an offering requires instructor approval.
 
@@ -58,6 +81,19 @@ Any compression, overlap, or removal required to fit the 11-week theory and eigh
 ## AI agents and academic integrity
 
 AI may explain concepts, diagnose code, propose tests, and compare alternatives. It cannot replace compilation, deterministic oracles, race/deadlock checks, or real performance experiments. Before a deadline, students must not request or submit a complete implementation closely matching the assigned task. Every submission discloses agent use and independent verification, and the student must explain all critical code and claims.
+
+### AI_Tutoring learning mechanism
+
+| Stage | Learner responsibility | Tutor support | Progression evidence |
+|---|---|---|---|
+| D0 Diagnose | Explain terms and predict behavior | Worked examples and immediate correction | Prerequisite classification and explain-back |
+| D1 Guided reproduction | Run and explain a minimal program | Steps, partial code, oracle | Correct rerun, boundary checks, explanation |
+| D2 Guided application | Handle one meaningful variation | Interfaces, milestones, verification list | Independent success on new input/size |
+| D3 Independent analysis | Select, diagnose, and compare | Socratic questions, counterexamples, evidence gaps | Alternatives, profiler/logs, reproduction |
+| D4 Evaluation | Resolve conflict, anomaly, and trade-off | Review questions and stop conditions | Scaling, OOD/risk, defended choice |
+| D5 Creation/transfer | Rebuild on an unfamiliar workload | Resources, safety, and review boundaries only | Reproducible creation, defense, validity limits |
+
+Hints follow a budget: L0 Socratic question, L1 evidence gap, L2 method suggestion, and L3 partial example from a different problem. The learner submits an attempt before core hints; the ceiling escalates to teacher/TA rather than releasing an answer. Mastery advances only with explainable execution, verification, measurement, counterexample, and transfer evidence—not chat count, code volume, or model confidence.
 
 ## Prerequisites and environment
 

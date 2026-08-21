@@ -22,6 +22,8 @@ page_key: resources
 
 ## 官方资源入口
 
+- [LLNL Introduction to Parallel Computing](https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial)：并行计算定义、体系结构、模型、设计与性能基础；
+- [ACM Parallel and Distributed Computing Knowledge Area](https://csed.acm.org/knowledge-areas-parallel-and-distributed-computing-pd-cs2013-version/)：本科核心知识、术语与能力要求；
 - [Google Colab FAQ](https://research.google.com/colaboratory/faq.html)
 - [Kaggle Notebooks 文档](https://www.kaggle.com/docs/notebooks)
 - [Lightning AI 计费说明](https://lightning.ai/docs/overview/faq/billing)
@@ -29,6 +31,9 @@ page_key: resources
 - [OpenMP Specifications](https://www.openmp.org/specifications/)
 - [MPI Forum Standards](https://www.mpi-forum.org/docs/)
 - [CUDA C++ Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/)
+- [OpenAI Developers / Codex](https://developers.openai.com/)：Codex的代码理解、构建、测试、修复和审查能力说明。
+
+<div class="notice"><strong>阅读顺序</strong>先用LLNL/ACM建立“并行计算是什么”的学科框架，再用OpenMP、CUDA和MPI规范确认API语义，最后用Profiler和真实实验回答“为什么快或为什么不快”。Codex文档说明Agent能做什么，不构成学生程序正确或性能更好的证据。</div>
 
 ## 实验记录模板
 
@@ -54,5 +59,5 @@ known_limitations: "..."
 - 云端环境结束前清理 Secret 和临时私有数据；
 - 引用实际使用的软件、文档、数据和生成式 AI。
 
-<div class="notice"><strong>核验日期</strong>资源链接与政策最后按课程规范于2026-08-20核验。配额、价格、GPU型号和服务条款可能随时变化，请在实验时重新核查。</div>
+<div class="notice"><strong>核验日期</strong>学科与Codex官方入口于2026-08-21核验；云资源政策按课程规范于2026-08-20核验。配额、价格、GPU型号、文档版本和服务条款可能变化，请在实验时重新核查。</div>
 </div>

@@ -36,6 +36,20 @@ page_key: labs
 
 对同一工作负载比较至少两个并行方案，或把所学方法迁移到陌生工作负载。交付可复现包、原始数据、图表、失败记录、限制和口头/书面答辩。
 
+## AI_Tutoring实验检查点
+
+每个实验按同一闭环进行：
+
+1. **Pre-predict**：学生先提交依赖、正确性风险、瓶颈和预期Scaling；
+2. **Attempt first**：核心提示前必须有自己的代码、命令、日志或分析；
+3. **Evidence diagnosis**：Tutor区分概念、实现、环境、验证和解释缺口；
+4. **Bounded hint**：从追问到方法建议逐级提示，不直接释放同题完整实现；
+5. **Deterministic checks**：执行编译、测试、Oracle、timeout与日志Schema检查；
+6. **Explain-back**：学生解释Agent建议、采纳/拒绝理由和结果变化；
+7. **Transfer probe**：用新输入、规模、调度、硬件或工作负载验证是否真正迁移。
+
+<div class="notice"><strong>Codex使用协议</strong>可以请Agent调查、生成候选、补测试和运行脚本；必须保存AI-use record，并把每个关键建议连接到真实执行或反例。无法解释的生成代码不能通过实验Gate。</div>
+
 ## 云端 GPU/MPI 资源提示
 
 本地缺少 `nvcc`、`nvidia-smi`、`mpicc` 或 `mpirun` 时，可考虑教师批准的云端环境：

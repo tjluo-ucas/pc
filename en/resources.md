@@ -22,6 +22,8 @@ page_key: resources
 
 ## Official resource entry points
 
+- [LLNL Introduction to Parallel Computing](https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial): definition, architectures, models, design, and performance foundations;
+- [ACM Parallel and Distributed Computing Knowledge Area](https://csed.acm.org/knowledge-areas-parallel-and-distributed-computing-pd-cs2013-version/): core terminology, knowledge, and competency expectations;
 - [Google Colab FAQ](https://research.google.com/colaboratory/faq.html)
 - [Kaggle Notebooks documentation](https://www.kaggle.com/docs/notebooks)
 - [Lightning AI billing FAQ](https://lightning.ai/docs/overview/faq/billing)
@@ -29,6 +31,9 @@ page_key: resources
 - [OpenMP Specifications](https://www.openmp.org/specifications/)
 - [MPI Forum Standards](https://www.mpi-forum.org/docs/)
 - [CUDA C++ Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/)
+- [OpenAI Developers / Codex](https://developers.openai.com/): official description of Codex capabilities for understanding, building, testing, fixing, and reviewing code.
+
+<div class="notice"><strong>Reading order</strong>Use LLNL/ACM to establish what parallel computing is, consult OpenMP/CUDA/MPI specifications for API semantics, then use profilers and real experiments to explain performance. Codex documentation describes agent capability; it is not evidence that a student program is correct or fast.</div>
 
 ## Experiment record template
 
@@ -54,5 +59,5 @@ known_limitations: "..."
 - clear secrets and temporary private data before releasing a cloud runtime;
 - cite the software, documentation, data, and generative AI actually used.
 
-<div class="notice"><strong>Verification date</strong>Resource links and policy statements were last checked in the course specification on 2026-08-20. Quotas, prices, GPU models, and provider terms may change at any time and must be rechecked during the experiment.</div>
+<div class="notice"><strong>Verification date</strong>Disciplinary and Codex official entry points were checked on 2026-08-21; cloud-resource policy was checked in the course specification on 2026-08-20. Quotas, prices, GPU models, documentation, and provider terms can change and must be rechecked during the experiment.</div>
 </div>

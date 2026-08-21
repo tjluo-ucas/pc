@@ -36,6 +36,20 @@ Establish Linux/SSH access, compilers, launchers, hardware, and versions. Run a 
 
 Compare at least two parallel solutions on the same workload, or transfer the method to an unfamiliar workload. Deliver a reproducible package, raw data, charts, failures, limitations, and an oral or written defense.
 
+## AI_Tutoring lab checkpoints
+
+Every experiment follows the same loop:
+
+1. **Pre-predict:** submit dependence, correctness risk, bottleneck, and expected scaling first;
+2. **Attempt first:** provide code, commands, logs, or analysis before core hints;
+3. **Evidence diagnosis:** the tutor separates concept, implementation, environment, verification, and explanation gaps;
+4. **Bounded hint:** support escalates from questions to methods without releasing a same-task complete implementation;
+5. **Deterministic checks:** run builds, tests, oracle, timeout, and log-schema checks;
+6. **Explain-back:** explain the agent advice, adoption/rejection, and observed change;
+7. **Transfer probe:** test mastery on a new input, scale, schedule, device, or workload.
+
+<div class="notice"><strong>Codex protocol</strong>Use an agent to investigate, propose candidates, add tests, and run scripts. Preserve an AI-use record and link every critical suggestion to actual execution or a counterexample. Generated code that cannot be explained does not pass a lab gate.</div>
+
 ## Cloud GPU/MPI resource guidance
 
 When local tools such as `nvcc`, `nvidia-smi`, `mpicc`, or `mpirun` are absent, an instructor-approved cloud runtime may be considered:

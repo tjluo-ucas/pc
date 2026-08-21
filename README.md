@@ -2,7 +2,7 @@
 
 Bilingual Jekyll course site for [tjluo-ucas.github.io/pc](https://tjluo-ucas.github.io/pc/), modeled on the UCAS Intelligent Software Engineering course site.
 
-The public site presents the approved course scope, learning outcomes, 11-week theory sequence, eight laboratory stages, assessment evidence, reproducibility rules, and official cloud-resource guidance in Chinese and English.
+The public site presents an authoritative definition of parallel computing, explains why coding agents do not remove the discipline's reasoning and evidence challenges, and shows how problem-first pedagogy plus AI_Tutoring moves learners from D0 diagnosis to D5 creation and transfer. It also preserves the approved 11-week theory sequence, eight laboratory stages, assessment evidence, reproducibility rules, and official cloud-resource guidance in Chinese and English.
 
 ## Local verification
 
